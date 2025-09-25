@@ -4,6 +4,15 @@
 
 by Rybochkin Aleksei
 2025
+--------------------------------
+Example:
+///
+/// password
+ char dec[] = {  112,  97,  115,  115,  119,  111,  114,  100 }
+//----
+ char hex[] = {  0x70,  0x61,  0x73,  0x73,  0x77,  0x6f,  0x72,  0x64 }
+/////////////////////
+
 */
 
 #include <stdio.h>
@@ -21,16 +30,16 @@ FILE *f;
 int main(int argc, char * argv[] ) {
 printf("Input the char string to convert in dec and hex string AND save to file TEST.TXT \n");
 
-fgets(a, MAX, stdin); /// ввод в массив с клавы
-fputs(a-1, stdout);  /// вывод на экран
+fgets(a, MAX, stdin); /// ГўГўГ®Г¤ Гў Г¬Г Г±Г±ГЁГў Г± ГЄГ«Г ГўГ»
+fputs(a-1, stdout);  /// ГўГ»ГўГ®Г¤ Г­Г  ГЅГЄГ°Г Г­
 ///*********
 
-/// просто вывод символов в dec
+/// ГЇГ°Г®Г±ГІГ® ГўГ»ГўГ®Г¤ Г±ГЁГ¬ГўГ®Г«Г®Гў Гў dec
 for (x=0;  x < strlen(a)-1 ;  x++ ) {
    printf(" dec %d = %d \n", x, a[x]);
 }
 
-/// просто вывод символов в hex
+/// ГЇГ°Г®Г±ГІГ® ГўГ»ГўГ®Г¤ Г±ГЁГ¬ГўГ®Г«Г®Гў Гў hex
 for (x=0;  x < strlen(a)-1 ;  x++ ) {
    printf(" hex %d = 0x%02x \n", x, a[x]);
 }
@@ -42,7 +51,7 @@ for (x=0;  x < strlen(a)-1 ;  x++ ) {
 
 
 ///********* SAVE to FILE   TEST.TXT
-f = fopen("TEST.TXT","a");  /// файл создается, или дополняется снизу если он есть.
+f = fopen("TEST.TXT","a");  /// ГґГ Г©Г« Г±Г®Г§Г¤Г ГҐГІГ±Гї, ГЁГ«ГЁ Г¤Г®ГЇГ®Г«Г­ГїГҐГІГ±Гї Г±Г­ГЁГ§Гі ГҐГ±Г«ГЁ Г®Г­ ГҐГ±ГІГј.
 
 fprintf(f,"///\n");
 fprintf(f,"/// %s ", a); ///*
@@ -77,3 +86,4 @@ fclose(f);
 printf("End\n");
 return 0;
 }
+
